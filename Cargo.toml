@@ -1,0 +1,20 @@
+[package]
+name = "rust_module"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_module"
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "rust_module_debug"
+path = "src/main.rs"
+
+[dependencies]
+pyo3 = { version = "0.21", features = ["extension-module"] }
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
